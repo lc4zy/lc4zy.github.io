@@ -25,7 +25,7 @@
 \- Không commit file lớn hơn 5 MB, và không commit khóa hay mật khẩu.
 
 ## Dự án
-- Brand C6r1t3, tagline "Investigate. Analyze. Document.". Focus: Digital Forensics, with Reverse Engineering as a secondary area.
+- Brand _lc4zy, tagline "Investigate. Analyze. Document.". Focus: Digital Forensics, with Reverse Engineering as a secondary area.
 - Hosting: Cloudflare Pages, https://c6r1t3.pages.dev/ (lệnh build: hugo, output: public, HUGO_VERSION=0.169.0, nhánh production: main). Không đổi cấu hình hosting và không tạo workflow GitHub Actions để deploy (đã bỏ workflow GitHub Pages cũ).
 - Bình luận Giscus đã chạy (layouts/_partials/comments.html + comments = true): giữ nguyên.
 - Music uses the local MP3 configured in [params.music]. Keep playback manual; do not autoplay or embed YouTube.

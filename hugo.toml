@@ -1,6 +1,6 @@
 baseURL = 'https://c6r1t3.pages.dev/'
 locale = 'en'
-title = "C6r1t3's Home"
+title = "_lc4zy's Home"
 theme = 'PaperMod'
 enableRobotsTXT = true
 
@@ -15,7 +15,7 @@ unsafe = true
 home = ['HTML', 'RSS', 'JSON']
 
 [params]
-author = 'C6r1t3'
+author = '_lc4zy'
 mainSections = ['posts']
 defaultTheme = 'auto'
 ShowReadingTime = true
@@ -37,7 +37,7 @@ favicon32x32 = 'icon.png'
 apple_touch_icon = 'icon.png'
 
 [params.label]
-text = 'C6r1t3'
+text = '_lc4zy'
 
 [params.footer]
 text = ''
@@ -60,7 +60,7 @@ Content = 'CTF writeups and security notes focused on Digital Forensics, Stegano
 
 [[params.socialIcons]]
 name = 'github'
-url = 'https://github.com/C6r1t3'
+url = 'https://github.com/lc4zy'
 
 [[params.socialIcons]]
 name = 'discord'
