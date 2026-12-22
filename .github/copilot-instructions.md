@@ -26,7 +26,7 @@
 
 ## Dự án
 - Brand _lc4zy, tagline "Investigate. Analyze. Document.". Focus: Digital Forensics, with Reverse Engineering as a secondary area.
-- Hosting: Cloudflare Pages, https://c6r1t3.pages.dev/ (lệnh build: hugo, output: public, HUGO_VERSION=0.169.0, nhánh production: main). Không đổi cấu hình hosting và không tạo workflow GitHub Actions để deploy (đã bỏ workflow GitHub Pages cũ).
+- Hosting: Cloudflare Pages, https://lc4zy.pages.dev/ (lệnh build: hugo, output: public, HUGO_VERSION=0.169.0, nhánh production: main). Không tạo workflow GitHub Actions để deploy (đã bỏ workflow GitHub Pages cũ).
 - Bình luận Giscus đã chạy (layouts/_partials/comments.html + comments = true): giữ nguyên.
 - Music uses the local MP3 configured in [params.music]. Keep playback manual; do not autoplay or embed YouTube.
 - Không bịa nội dung, flag, ảnh, số liệu, thông tin cá nhân hay chứng chỉ.
